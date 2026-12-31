@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MegaGoal 2 Review | Grade 11 Pathways</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy:#0f172a;--navy-light:#1e293b;
+  --sky:#0284c7;--sky-light:#38bdf8;
+  --gold:#d97706;--gold-light:#f59e0b;
+  --bg1:#e0f2fe;--bg2:#f1f5f9;
+  --card:#ffffff;--text:#0f172a;--muted:#64748b;
+  --border:#cbd5e1;--danger:#dc2626;--success:#15803d;
+}
+body{font-family:"Segoe UI",Tahoma,sans-serif;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--text);line-height:1.8;min-height:100vh}
+.container{max-width:1120px;margin:0 auto;padding:0 18px}
+.site-header{background:linear-gradient(135deg,var(--navy),var(--sky));color:#fff;text-align:center;padding:24px 0 18px;border-bottom:5px solid var(--gold)}
+.site-header h1{font-size:1.9rem}
+.site-header p{opacity:.9;margin-top:4px;font-size:.94rem}
+main{background:var(--card);border-radius:16px;padding:30px 26px;box-shadow:0 8px 24px rgba(15,23,42,.12);min-height:520px;margin:26px auto 55px}
+.welcome-page{text-align:center;padding:45px 20px;max-width:720px;margin:0 auto}
+.welcome-page .author{display:inline-block;background:#ecfdf5;border:2px solid var(--sky);color:var(--navy);padding:5px 20px;border-radius:25px;font-weight:800;font-size:.95rem;margin-bottom:18px}
+.welcome-page h2{color:var(--navy);font-size:2rem;margin-bottom:12px}
+.welcome-page p.lead{color:var(--muted);font-size:1.05rem;margin-bottom:28px}
+.welcome-page .btn-enter{padding:15px 46px;font-size:1.12rem;border-radius:14px;border:none;background:linear-gradient(135deg,var(--sky),var(--gold));color:#fff;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(2,132,199,.35);transition:all .25s}
+.welcome-page .btn-enter:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(2,132,199,.45)}
+.hub-page{text-align:center;padding:15px 5px}
+.hub-page h2{color:var(--navy);font-size:1.6rem;margin-bottom:8px}
+.hub-page .sub{color:var(--muted);margin-bottom:28px}
+.hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:760px;margin:0 auto}
+.hub-tile{background:linear-gradient(135deg,#f0f9ff,#fef3c7);border-radius:18px;padding:32px 22px;border:2px solid var(--border);cursor:pointer;transition:all .22s;text-align:center}
+.hub-tile:hover{transform:translateY(-6px);box-shadow:0 12px 26px rgba(15,23,42,.15);border-color:var(--sky)}
+.hub-tile .icon{font-size:2.6rem;margin-bottom:10px}
+.hub-tile h3{color:var(--navy);font-size:1.35rem;margin-bottom:8px}
+.hub-tile p{color:var(--muted);font-size:.94rem}
+.hub-tile.exams{background:linear-gradient(135deg,#fef3c7,#fffbeb)}
+.hub-tile.exams:hover{border-color:var(--gold)}
+.list-page h2{color:var(--navy);font-size:1.55rem;margin-bottom:6px;border-bottom:3px solid var(--gold);padding-bottom:10px}
+.list-page .hint{color:var(--muted);font-size:.93rem;margin-bottom:20px}
+.page-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.page-btn{display:block;width:100%;text-align:left;padding:16px 18px;border:2px solid var(--border);border-radius:14px;background:#f0f9ff;cursor:pointer;transition:all .2s;font-size:1rem;font-weight:800;color:var(--navy)}
+.page-btn:hover{background:#fef3c7;border-color:var(--sky);transform:translateX(5px)}
+.page-btn .desc{display:block;font-size:.84rem;font-weight:500;color:var(--muted);margin-top:3px}
+.page-btn.exam-btn:hover{background:#fffbeb;border-color:var(--gold)}
+.page-btn.final-btn{grid-column:1 / -1;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-color:var(--gold);color:#fff;text-align:center}
+.page-btn.final-btn .desc{color:#fff;opacity:.92}
+.page-btn.final-btn:hover{transform:translateY(-4px);box-shadow:0 8px 20px rgba(217,119,6,.35)}
+.top-back{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:10px}
+.back-btn{padding:8px 18px;border:2px solid var(--navy);border-radius:10px;background:#fff;color:var(--navy);font-weight:700;cursor:pointer;font-size:.92rem}
+.back-btn:hover{background:var(--navy);color:#fff}
+.lesson-head{border-bottom:3px solid var(--gold);padding-bottom:12px;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.lesson-head h2{color:var(--navy);font-size:1.45rem}
+.lesson-head .tag{background:var(--sky);color:#fff;padding:4px 14px;border-radius:20px;font-size:.8rem;font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.side-box{border-radius:14px;padding:18px}
+.side-box.important{background:#fffbeb;border:2px solid var(--gold-light)}
+.side-box.summary{background:#e0f2fe;border:2px solid var(--sky)}
+.side-box .box-title{display:inline-block;font-size:.85rem;font-weight:800;padding:3px 12px;border-radius:8px;margin-bottom:12px}
+.side-box.important .box-title{background:var(--gold);color:#fff}
+.side-box.summary .box-title{background:var(--sky);color:#fff}
+.side-box h4{color:var(--navy);margin:12px 0 6px;font-size:1.03rem}
+.side-box ul,.side-box ol{margin-left:20px}
+.side-box li{margin-bottom:7px;font-size:.94rem}
+.side-box p{font-size:.94rem;margin-bottom:8px}
+.rule{background:#fff;border-left:4px solid var(--sky);padding:8px 12px;border-radius:8px;font-weight:700;margin:8px 0;color:var(--navy);font-size:.95rem}
+.example{background:#fef3c7;border-left:4px solid var(--gold);padding:8px 12px;border-radius:8px;margin:8px 0;font-size:.92rem}
+.arabic-explain{margin-top:22px;background:#f8fafc;border:2px solid var(--navy);border-radius:14px;padding:18px;direction:rtl;text-align:right}
+.arabic-explain h3{color:var(--navy);font-size:1.15rem;margin-bottom:10px;border-bottom:2px dashed var(--border);padding-bottom:8px}
+.arabic-explain p{font-size:.96rem;margin-bottom:8px}
+.arabic-explain ul{margin-right:20px;margin-bottom:8px}
+.arabic-explain li{margin-bottom:6px;font-size:.95rem}
+.practice-box{margin-top:22px;background:#f0f9ff;border:2px dashed var(--sky);border-radius:14px;padding:18px}
+.practice-box h3{color:var(--navy);font-size:1.12rem;margin-bottom:12px}
+.practice-q{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px;margin-bottom:14px}
+.practice-q .pq-title{font-weight:700;color:var(--navy);margin-bottom:10px}
+.practice-q .pq-options{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.practice-q .pq-opt{padding:8px 16px;border:2px solid var(--border);border-radius:9px;background:#fff;cursor:pointer;font-size:.94rem;transition:all .15s}
+.practice-q .pq-opt:hover{border-color:var(--sky);background:#e0f2fe}
+.practice-q .pq-opt.correct{border-color:var(--success);background:#dcfce7;font-weight:700}
+.practice-q .pq-opt.wrong{border-color:var(--danger);background:#fee2e2}
+.practice-q .pq-feedback{margin-top:8px;font-weight:700;font-size:.92rem}
+.practice-q .pq-feedback.ok{color:var(--success)}
+.practice-q .pq-feedback.no{color:var(--danger)}
+.solution-btn{padding:7px 18px;border:2px solid var(--navy);border-radius:8px;background:#fff;color:var(--navy);font-weight:700;cursor:pointer;font-size:.9rem}
+.solution-btn:hover{background:var(--navy);color:#fff}
+.solution-content{display:none;margin-top:10px;background:#e0f2fe;border-left:4px solid var(--sky);padding:10px 14px;border-radius:8px;font-size:.92rem}
+.solution-content.show{display:block}
+.quiz-head{background:linear-gradient(135deg,var(--navy),var(--sky));color:#fff;border-radius:14px;padding:18px 22px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.quiz-head h2{font-size:1.22rem}
+.quiz-head .count{background:var(--gold);padding:4px 14px;border-radius:20px;font-size:.85rem;font-weight:700}
+.question{background:#f0f9ff;border-radius:12px;padding:18px;margin-bottom:14px;border:1px solid var(--border)}
+.q-text{font-weight:700;font-size:1.02rem;margin-bottom:14px;display:flex;gap:10px;color:var(--navy)}
+.q-num{background:var(--navy);color:#fff;min-width:30px;height:30px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:.85rem;flex-shrink:0}
+.options{display:flex;flex-direction:column;gap:8px}
+.option{padding:10px 14px;border:2px solid var(--border);border-radius:9px;background:#fff;cursor:pointer;text-align:left;font-size:.95rem;transition:all .15s}
+.option:hover{border-color:var(--sky);background:#e0f2fe}
+.option.correct{border-color:var(--success);background:#dcfce7;font-weight:700}
+.option.wrong{border-color:var(--danger);background:#fee2e2}
+.option.disabled{pointer-events:none}
+.actions{text-align:center;margin-top:20px}
+.btn{padding:11px 26px;border:none;border-radius:10px;font-size:.98rem;font-weight:700;cursor:pointer;margin:5px;transition:all .2s}
+.btn-main{background:linear-gradient(135deg,var(--sky),var(--navy));color:#fff}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-outline{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+.result-box{text-align:center;padding:32px;background:linear-gradient(135deg,#f0f9ff,#fef3c7);border-radius:16px;border:2px solid var(--sky);margin-bottom:20px}
+.result-box h2{color:var(--navy);margin-bottom:10px}
+.score{font-size:3rem;font-weight:800;margin:8px 0}
+.score.pass{color:var(--success)}
+.score.fail{color:var(--danger)}
+.result-box p{color:var(--muted)}
+.site-footer{background:var(--navy);color:#cbd5e1;text-align:center;padding:18px 0;font-size:.86rem;border-top:4px solid var(--gold)}
+@media(max-width:760px){.hub-grid,.page-list,.split{grid-template-columns:1fr}.site-header h1{font-size:1.55rem}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <h1>🌐 MegaGoal 2 Review</h1>
+    <p>English — Grade 11 Pathways — Second Year</p>
+  </div>
+</header>
+
+<div class="container">
+  <main id="app"></main>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>MegaGoal 2 Review — Pathways System — 1448 AH</p>
+  </div>
+</footer>
+
+<script>
+/* ===================== الدروس (12 وحدة) مع شرح عربي وإنجليزي ===================== */
+const lessons = {
+  u1: {
+    title: "Unit 1: Connected by Technology",
+    tag: "Unit 1",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Auxiliary verbs (do/have/be):</strong> form questions, negatives, tenses.</li>
+        <li><strong>Comparative & superlative:</strong> big → bigger → the biggest.</li>
+        <li><strong>Needs to be done / have-get something done.</strong></li>
+        <li><strong>Past participles as adjectives:</strong> bored, excited.</li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Technology connects people worldwide. Auxiliary verbs help form questions and negatives.</p>
+      <div class="rule">Needs + to be + past participle = necessity</div>
+      <div class="example"><strong>Example:</strong> I had my phone fixed yesterday.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتعلم التحدث عن التكنولوجيا ووسائل التواصل الحديثة، وكيف نسأل ونؤكد ونوضح المعلومات.</p>
+      <ul>
+        <li><strong>الأفعال المساعدة (do / have / be):</strong> لتكوين السؤال والنفي والأزمنة، مثل: <em>Do you use a smartphone?</em></li>
+        <li><strong>المقارنة والتفضيل:</strong> <em>bigger than</em> للمقارنة، <em>the biggest</em> للتفضيل.</li>
+        <li><strong>needs to be done:</strong> شيء يحتاج إلى إصلاح، مثل: <em>The laptop needs to be fixed</em>.</li>
+        <li><strong>have/get something done:</strong> تطلب من غيرك فعل شيء لك، مثل: <em>I had my phone repaired</em>.</li>
+        <li><strong>الصفات المشتقة:</strong> <em>bored</em> (يشعر بالملل) و<em>boring</em> (ممل).</li>
+      </ul>
+    `,
+    practice: [
+      { q:"She has her car ___ every month.", options:["washed","wash","washing","to wash"], answer:0, solution:"have + object + past participle → washed." },
+      { q:"This is the ___ movie I have ever seen.", options:["interesting","more interesting","most interesting","less interesting"], answer:2, solution:"Superlative: the + most + adjective." },
+      { q:"___ you like to join us?", options:["Do","Does","Would","Are"], answer:2, solution:"'Would you like to...' polite invitation." },
+      { q:"The window needs ___ .", options:["to fix","fixing","fixed","fix"], answer:1, solution:"need + gerund (fixing)." }
+    ]
+  },
+
+  u2: {
+    title: "Unit 2: Crime Doesn't Pay",
+    tag: "Unit 2",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Passive voice:</strong> be + past participle.</li>
+        <li><strong>Past perfect:</strong> had + past participle.</li>
+        <li><strong>Past progressive:</strong> was/were + V-ing.</li>
+        <li><strong>Used to / would:</strong> past habits.</li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Use passive when focusing on the action. Past perfect shows an action completed before another past action.</p>
+      <div class="rule">The police arrested the thief. → The thief was arrested.</div>
+      <div class="example"><strong>Example:</strong> By the time we arrived, the crime had already happened.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن الجرائم والعقوبات ونقرأ مقالات إخبارية ونشرح خطوات عملية.</p>
+      <ul>
+        <li><strong>المبني للمجهول:</strong> <em>The thief was arrested</em> (أُلقي القبض على اللص).</li>
+        <li><strong>الماضي التام:</strong> <em>He had escaped before the police arrived</em>.</li>
+        <li><strong>الماضي المستمر:</strong> <em>He was watching TV when the phone rang</em>.</li>
+        <li><strong>used to / would:</strong> عادات في الماضي: <em>I used to play football</em>.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"The robber ___ by the police last night.", options:["arrested","was arrested","has arrested","is arresting"], answer:1, solution:"Passive past: was + past participle." },
+      { q:"By the time we got there, the thief ___ .", options:["escaped","had escaped","has escaped","was escaping"], answer:1, solution:"Past perfect shows an earlier past action." },
+      { q:"I ___ play football when I was young.", options:["used to","use to","am used to","was used to"], answer:0, solution:"'Used to + base verb'." },
+      { q:"He ___ TV when the phone rang.", options:["watched","was watching","has watched","watches"], answer:1, solution:"Past progressive for interrupted action." }
+    ]
+  },
+
+  u3: {
+    title: "Unit 3: Far and Away",
+    tag: "Unit 3",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Adverbs of degree:</strong> very, quite, too, enough.</li>
+        <li><strong>Future with be going to / will.</strong></li>
+        <li><strong>Information questions.</strong></li>
+        <li><strong>Present progressive.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>'Be going to' = prior plan; 'will' = spontaneous decision or prediction.</p>
+      <div class="rule">Be going to + base verb → planned future</div>
+      <div class="example"><strong>Example:</strong> We're going to visit Dubai next summer.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن السفر وتجارب السفر والفنادق وطلب الخدمات.</p>
+      <ul>
+        <li><strong>ظروف الدرجة:</strong> <em>very</em> جداً، <em>too</em> أكثر من اللازم، <em>enough</em> كافٍ.</li>
+        <li><strong>be going to:</strong> خطة مسبقة: <em>We are going to travel next week</em>.</li>
+        <li><strong>will:</strong> قرار لحظي أو توقع: <em>I think it will rain</em>.</li>
+        <li><strong>الأسئلة المعلوماتية:</strong> who / what / where / when / why / how.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"I think it ___ rain tomorrow.", options:["will","is going to","shall","would"], answer:0, solution:"'Will' for predictions." },
+      { q:"We ___ travel next week; we already bought tickets.", options:["will","are going to","were","have"], answer:1, solution:"Prior plan → be going to." },
+      { q:"The hotel is ___ expensive.", options:["too","very much","enough","much"], answer:0, solution:"'Too + adjective'." },
+      { q:"___ did you stay in Paris?", options:["How long","How many","What long","Where long"], answer:0, solution:"'How long' asks about duration." }
+    ]
+  },
+
+  u4: {
+    title: "Unit 4: TV Around the World",
+    tag: "Unit 4",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Direct & indirect objects.</strong></li>
+        <li><strong>To / for before indirect objects.</strong></li>
+        <li><strong>Articles:</strong> a, an, the.</li>
+        <li><strong>Adjective clauses & relative pronouns.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Relative pronouns connect clauses: who (people), which (things), that, whose, where.</p>
+      <div class="rule">The show + which I watch = The show which I watch.</div>
+      <div class="example"><strong>Example:</strong> The program that I watched was interesting.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن البرامج التلفزيونية والمهرجانات ونعبر عن التفضيلات.</p>
+      <ul>
+        <li><strong>المفعول المباشر وغير المباشر:</strong> <em>She gave him a book</em>.</li>
+        <li><strong>to / for:</strong> <em>She gave a book to him</em> / <em>She bought a book for him</em>.</li>
+        <li><strong>أدوات التعريف:</strong> a / an / the.</li>
+        <li><strong>الضمائر الموصولة:</strong> who، which، that، whose، where.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"She gave the book ___ me.", options:["to","for","at","with"], answer:0, solution:"'Give + DO + to + IO'." },
+      { q:"The man ___ lives next door is a teacher.", options:["which","who","whose","where"], answer:1, solution:"'Who' for people as subject." },
+      { q:"This is the house ___ I grew up.", options:["which","who","where","whose"], answer:2, solution:"'Where' for places." },
+      { q:"I bought a present ___ my sister.", options:["to","for","at","with"], answer:1, solution:"'Buy + DO + for + IO'." }
+    ]
+  },
+
+  u5: {
+    title: "Unit 5: Working 9 to 5",
+    tag: "Unit 5",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Subjunctive:</strong> suggest/recommend/insist + that + base verb.</li>
+        <li><strong>I'd like you + infinitive.</strong></li>
+        <li><strong>I want you + infinitive.</strong></li>
+        <li><strong>Tag questions.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>The subjunctive uses the base verb after 'suggest, recommend, insist, demand'.</p>
+      <div class="rule">I suggest that she take a break. (NOT takes)</div>
+      <div class="example"><strong>Example:</strong> I'd like you to finish the report today.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن الوظائف والأعمال، ونطلب الطلبات، ونعبّر عن الالتزام والضرورة.</p>
+      <ul>
+        <li><strong>صيغة الأمر (Subjunctive):</strong> بعد <em>suggest, recommend, insist</em> نستخدم المصدر بدون to: <em>I suggest that he go</em>.</li>
+        <li><strong>I'd like you + to + فعل:</strong> <em>I'd like you to help me</em>.</li>
+        <li><strong>I want you + to + فعل:</strong> <em>I want you to finish now</em>.</li>
+        <li><strong>الأسئلة الذيلية:</strong> <em>You work here, don't you?</em></li>
+      </ul>
+    `,
+    practice: [
+      { q:"The doctor suggested that he ___ more rest.", options:["gets","get","getting","got"], answer:1, solution:"Subjunctive: base verb after 'suggested that'." },
+      { q:"You're a teacher, ___ ?", options:["aren't you","don't you","isn't it","are you"], answer:0, solution:"Tag question matches verb 'to be'." },
+      { q:"I'd like you ___ the report.", options:["finish","to finish","finishing","finished"], answer:1, solution:"'Would like + object + infinitive'." },
+      { q:"She doesn't like coffee, ___ ?", options:["does she","doesn't she","is she","isn't she"], answer:0, solution:"Negative statement → positive tag." }
+    ]
+  },
+
+  u6: {
+    title: "Unit 6: Going Green",
+    tag: "Unit 6",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Gerunds after verbs:</strong> enjoy, avoid, mind + V-ing.</li>
+        <li><strong>Infinitives after verbs:</strong> decide, hope, promise + to + base verb.</li>
+        <li><strong>Conditionals:</strong> If + present, will + base verb.</li>
+        <li><strong>I'd rather + base verb.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Some verbs take gerunds, others take infinitives.</p>
+      <div class="rule">Enjoy + V-ing | Decide + to + V</div>
+      <div class="example"><strong>Example:</strong> If we recycle more, we will reduce waste.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن البيئة وكيف نكون مسؤولين بيئياً ونقدم الاقتراحات.</p>
+      <ul>
+        <li><strong>المصدر (Gerund):</strong> بعد <em>enjoy, avoid, mind</em> نستخدم V-ing: <em>I enjoy walking</em>.</li>
+        <li><strong>المصدر بـ to:</strong> بعد <em>decide, hope, promise</em>: <em>She decided to buy a car</em>.</li>
+        <li><strong>الجملة الشرطية الأولى:</strong> <em>If + مضارع, will + مصدر</em>: <em>If it rains, we will stay home</em>.</li>
+        <li><strong>I'd rather + فعل:</strong> <em>I'd rather drink tea</em>.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"I enjoy ___ in the park.", options:["walk","to walk","walking","walked"], answer:2, solution:"'Enjoy + gerund'." },
+      { q:"She decided ___ a new car.", options:["buying","to buy","buy","bought"], answer:1, solution:"'Decide + infinitive'." },
+      { q:"If it rains, we ___ stay home.", options:["will","would","are","were"], answer:0, solution:"First conditional." },
+      { q:"I'd rather ___ tea than coffee.", options:["drink","drinking","to drink","drank"], answer:0, solution:"'Would rather + base verb'." }
+    ]
+  },
+
+  u7: {
+    title: "Unit 7: There's No Place Like Home",
+    tag: "Unit 7",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Adjective order:</strong> opinion, size, age, shape, color, origin, material, purpose.</li>
+        <li><strong>Too and enough.</strong></li>
+        <li><strong>Requests, offers, promises, warnings.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Adjective order follows a fixed pattern. 'Too' = more than needed; 'enough' = sufficient.</p>
+      <div class="rule">a beautiful big old round red Italian wooden dining table</div>
+      <div class="example"><strong>Example:</strong> The apartment is too small for us.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن المنزل ونصف الأشياء التي نبحث عنها ونوجه الطلبات.</p>
+      <ul>
+        <li><strong>ترتيب الصفات:</strong> الرأي ثم الحجم ثم العمر ثم الشكل ثم اللون ثم الأصل ثم المادة: <em>a beautiful big old red Italian table</em>.</li>
+        <li><strong>too + صفة:</strong> أكثر من اللازم: <em>The room is too small</em>.</li>
+        <li><strong>صفة + enough:</strong> كافٍ: <em>He is old enough to drive</em>.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"She bought a ___ table.", options:["wooden round big","big round wooden","round big wooden","wooden big round"], answer:1, solution:"Order: size → shape → material." },
+      { q:"The room is ___ small for five people.", options:["enough","too","very much","much"], answer:1, solution:"'Too + adjective'." },
+      { q:"He isn't old ___ to drive.", options:["too","enough","much","very"], answer:1, solution:"'Adjective + enough'." },
+      { q:"Which is correct order?", options:["new nice house","nice new house","house new nice","new house nice"], answer:1, solution:"Opinion before age." }
+    ]
+  },
+
+  u8: {
+    title: "Unit 8: The Sporting Life",
+    tag: "Unit 8",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Gerunds as subjects:</strong> Swimming is good exercise.</li>
+        <li><strong>Superlative + present perfect.</strong></li>
+        <li><strong>Present perfect progressive.</strong></li>
+        <li><strong>Adverbs of manner.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Present perfect progressive = actions started in past and continue now.</p>
+      <div class="rule">Have/has been + V-ing → ongoing action</div>
+      <div class="example"><strong>Example:</strong> I have been playing tennis for five years.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن الأولمبياد والرياضة والرياضيين وكيف نشجع ونعبر عن الثقة.</p>
+      <ul>
+        <li><strong>المصدر (Gerund) كفاعل:</strong> <em>Swimming is my favorite sport</em>.</li>
+        <li><strong>التفضيل + المضارع التام:</strong> <em>This is the best game I have ever seen</em>.</li>
+        <li><strong>المضارع التام المستمر:</strong> <em>have/has been + V-ing</em>: <em>She has been running for two hours</em>.</li>
+        <li><strong>ظروف الحال:</strong> <em>well, quickly, carefully</em>.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"___ is my favorite sport.", options:["Swim","Swimming","To swim","Swam"], answer:1, solution:"Gerund as subject." },
+      { q:"She has been ___ for two hours.", options:["run","running","runs","ran"], answer:1, solution:"Present perfect progressive." },
+      { q:"This is the best game I ___ .", options:["have ever seen","saw","see","was seeing"], answer:0, solution:"Superlative + present perfect." },
+      { q:"He plays football ___ .", options:["good","well","better","best"], answer:1, solution:"Adverb of manner: well." }
+    ]
+  },
+
+  u9: {
+    title: "Unit 9: Laugh Out Loud",
+    tag: "Unit 9",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>-ed vs -ing adjectives.</strong></li>
+        <li><strong>Get + adjective / Get + past participle.</strong></li>
+        <li><strong>The...the... comparatives.</strong></li>
+        <li><strong>Such...that / So...that.</strong></li>
+        <li><strong>Modals:</strong> can't, could, must, may, might.</li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>-ed adjectives describe feelings; -ing adjectives describe the cause.</p>
+      <div class="rule">I am bored. (feeling) | The movie is boring. (causing)</div>
+      <div class="example"><strong>Example:</strong> The more you read, the more you learn.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن الفكاهة والضحك ونشرح النتائج بالمقارنات ونعبر عن الأمنيات والندم.</p>
+      <ul>
+        <li><strong>الصفات بـ -ed / -ing:</strong> <em>bored</em> (يشعر بالملل) و<em>boring</em> (ممل).</li>
+        <li><strong>get + صفة:</strong> <em>get tired, get married</em>.</li>
+        <li><strong>The + مقارنة، the + مقارنة:</strong> <em>The more you practice, the better you get</em>.</li>
+        <li><strong>So + صفة + that:</strong> <em>The movie was so funny that we laughed</em>.</li>
+        <li><strong>أفعال الاحتمال:</strong> <em>must, may, might, can't, could</em>.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"I'm ___ with this book.", options:["bore","boring","bored","bores"], answer:2, solution:"-ed adjective for feelings." },
+      { q:"The movie was so ___ that we laughed.", options:["fun","funny","funnily","funnier"], answer:1, solution:"'So + adjective + that'." },
+      { q:"The more you practice, the ___ you get.", options:["good","better","best","well"], answer:1, solution:"'The + comparative'." },
+      { q:"He ___ be tired after the long trip.", options:["must","can","will","shall"], answer:0, solution:"'Must' expresses logical deduction." }
+    ]
+  },
+
+  u10: {
+    title: "Unit 10: You Are What You Eat",
+    tag: "Unit 10",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Phrasal verbs:</strong> separable and nonseparable.</li>
+        <li><strong>Count / noncount nouns.</strong></li>
+        <li><strong>Quantity expressions.</strong></li>
+        <li><strong>Sequence words.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Some phrasal verbs can be separated; others cannot.</p>
+      <div class="rule">Count nouns: many, few | Noncount: much, little</div>
+      <div class="example"><strong>Example:</strong> First, wash the vegetables. Then, chop them finely.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن الطعام والوجبات والعادات الغذائية وكيف نعرض الطعام ونقدمه.</p>
+      <ul>
+        <li><strong>الأفعال المركبة:</strong> <em>turn off</em> يطفئ، <em>look after</em> يعتني.</li>
+        <li><strong>المعدود وغير المعدود:</strong> <em>apple</em> معدود (many/few)، <em>milk</em> غير معدود (much/little).</li>
+        <li><strong>أدوات الكمية:</strong> some / any / few / little / much / many / enough.</li>
+        <li><strong>كلمات الترتيب:</strong> First، then، after that، finally.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"I need to ___ the light before sleeping.", options:["turn off","turn on","turn up","turn down"], answer:0, solution:"'Turn off' = switch off." },
+      { q:"How ___ sugar do you need?", options:["many","much","few","a few"], answer:1, solution:"'Sugar' is noncount → much." },
+      { q:"Would you ___ some tea?", options:["like","want","love","prefer"], answer:0, solution:"Polite offer." },
+      { q:"There are ___ apples on the table.", options:["much","a little","a few","little"], answer:2, solution:"'Apples' is count → a few." }
+    ]
+  },
+
+  u11: {
+    title: "Unit 11: Amazing Animals",
+    tag: "Unit 11",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Passive modals:</strong> must be protected.</li>
+        <li><strong>Passive with reporting verbs.</strong></li>
+        <li><strong>All / both / neither / none.</strong></li>
+        <li><strong>Both...and / neither...nor / either...or.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Passive modals: modal + be + past participle.</p>
+      <div class="rule">must + be + past participle = must be protected</div>
+      <div class="example"><strong>Example:</strong> It is said that dolphins are very intelligent.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن الحيوانات وسلوكها ونطلب النصيحة ونقدمها.</p>
+      <ul>
+        <li><strong>المبني للمجهول مع الأفعال الناقصة:</strong> <em>must be protected</em> يجب حمايتها.</li>
+        <li><strong>المبني للمجهول مع أفعال القول:</strong> <em>It is said that...</em> يقال إن.</li>
+        <li><strong>all / both / neither / none:</strong> كل / كلا / لا هذا ولا ذاك / لا شيء.</li>
+        <li><strong>both...and / neither...nor / either...or:</strong> للربط بين عنصرين.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"Endangered species ___ protected.", options:["must be","must","must to be","must is"], answer:0, solution:"Passive modal: must + be + past participle." },
+      { q:"It ___ that elephants have excellent memory.", options:["is said","says","said","is saying"], answer:0, solution:"Passive with reporting verb." },
+      { q:"___ cats and dogs are popular pets.", options:["Both","Either","Neither","All"], answer:0, solution:"'Both...and'." },
+      { q:"___ of the animals were harmed.", options:["None","All","Both","Each"], answer:0, solution:"'None' = not any." }
+    ]
+  },
+
+  u12: {
+    title: "Unit 12: What Would You Do?",
+    tag: "Unit 12",
+    important: `
+      <h4>🔑 Key Points</h4>
+      <ul>
+        <li><strong>Present vs. past hypothetical conditionals.</strong></li>
+        <li><strong>Implied conditionals.</strong></li>
+        <li><strong>As if / as though.</strong></li>
+        <li><strong>Future progressive & future perfect.</strong></li>
+        <li><strong>Used to vs. be used to.</strong></li>
+      </ul>
+    `,
+    summary: `
+      <h4>📋 Summary</h4>
+      <p>Second conditional = unreal present. Third conditional = unreal past.</p>
+      <div class="rule">If + past, would + base | If + past perfect, would have + past participle</div>
+      <div class="example"><strong>Example:</strong> If I had known, I would have helped you.</div>
+    `,
+    arabic: `
+      <h3>📖 الشرح بالعربية</h3>
+      <p>في هذه الوحدة نتحدث عن الأخلاق والمبادئ والمواقف الافتراضية ونعبر عن الآراء.</p>
+      <ul>
+        <li><strong>الجملة الشرطية الثانية:</strong> <em>If + past, would + base</em>: <em>If I were you, I would apologize</em>.</li>
+        <li><strong>الجملة الشرطية الثالثة:</strong> <em>If + past perfect, would have + past participle</em>: <em>If she had studied, she would have passed</em>.</li>
+        <li><strong>as if / as though:</strong> <em>He behaves as if he were the boss</em>.</li>
+        <li><strong>المستقبل المستمر والتام:</strong> <em>will be + V-ing</em> / <em>will have + past participle</em>.</li>
+        <li><strong>used to vs. be used to:</strong> <em>used to</em> عادة في الماضي، <em>be used to</em> معتاد على.</li>
+      </ul>
+    `,
+    practice: [
+      { q:"If I ___ you, I would apologize.", options:["am","was","were","be"], answer:2, solution:"Second conditional: If + were." },
+      { q:"If she had studied, she ___ passed.", options:["would","would have","will have","had"], answer:1, solution:"Third conditional." },
+      { q:"By next year, I ___ graduated.", options:["will","will have","have","would have"], answer:1, solution:"Future perfect." },
+      { q:"He behaves as if he ___ the boss.", options:["is","were","was","be"], answer:1, solution:"'As if' + past subjunctive." }
+    ]
+  }
+};
+
+/* ===================== بنك الأسئلة (20 لكل وحدة) ===================== */
+const chapterBank = {
+  ch1: [
+    { q:"She has her car ___ every month.", options:["washed","wash","washing","to wash"], answer:0 },
+    { q:"This is the ___ movie I have ever seen.", options:["interesting","more interesting","most interesting","less interesting"], answer:2 },
+    { q:"___ you like to join us?", options:["Do","Does","Would","Are"], answer:2 },
+    { q:"The window needs ___ .", options:["to fix","fixing","fixed","fix"], answer:1 },
+    { q:"I'm ___ in learning new technology.", options:["interest","interesting","interested","interests"], answer:2 },
+    { q:"She is ___ than her sister.", options:["tall","taller","tallest","more tall"], answer:1 },
+    { q:"They have their house ___ every year.", options:["paint","painting","painted","to paint"], answer:2 },
+    { q:"___ he like coffee?", options:["Do","Does","Is","Are"], answer:1 },
+    { q:"I have been ___ for two hours.", options:["study","studying","studied","to study"], answer:1 },
+    { q:"The book is ___ than the movie.", options:["good","better","best","more good"], answer:1 },
+    { q:"He needs ___ the report.", options:["finish","to finish","finishing","finished"], answer:1 },
+    { q:"Technology has ___ our lives.", options:["change","changed","changing","changes"], answer:1 },
+    { q:"She ___ have her hair cut tomorrow.", options:["is","was","will","are"], answer:2 },
+    { q:"He is ___ person I know.", options:["kind","kinder","the kindest","more kind"], answer:2 },
+    { q:"They didn't ___ the message.", options:["receive","received","receiving","to receive"], answer:0 },
+    { q:"This app is ___ than that one.", options:["useful","more useful","most useful","usefuller"], answer:1 },
+    { q:"I have ___ my phone fixed.", options:["have","has","had","having"], answer:2 },
+    { q:"___ she call you yesterday?", options:["Do","Does","Did","Is"], answer:2 },
+    { q:"The screen needs to be ___ .", options:["repair","repaired","repairing","to repair"], answer:1 },
+    { q:"He was ___ by the news.", options:["amaze","amazing","amazed","amazes"], answer:2 }
+  ],
+  ch2: [
+    { q:"The robber ___ by the police last night.", options:["arrested","was arrested","has arrested","is arresting"], answer:1 },
+    { q:"By the time we got there, the thief ___ .", options:["escaped","had escaped","has escaped","was escaping"], answer:1 },
+    { q:"I ___ play football when I was young.", options:["used to","use to","am used to","was used to"], answer:0 },
+    { q:"He ___ TV when the phone rang.", options:["watched","was watching","has watched","watches"], answer:1 },
+    { q:"The money ___ stolen yesterday.", options:["is","was","has","were"], answer:1 },
+    { q:"The crime ___ before the police arrived.", options:["happened","had happened","was happening","happens"], answer:1 },
+    { q:"She ___ to be a lawyer.", options:["used","use","using","uses"], answer:0 },
+    { q:"They ___ the suspect when the alarm rang.", options:["questioned","were questioning","had questioned","have questioned"], answer:1 },
+    { q:"The thief ___ caught eventually.", options:["is","was","are","were"], answer:1 },
+    { q:"By 2020, the case ___ closed.", options:["was","had been","is","has been"], answer:1 },
+    { q:"My grandfather ___ tell us stories.", options:["would","will","can","may"], answer:0 },
+    { q:"The evidence ___ presented in court.", options:["was","were","is","are"], answer:0 },
+    { q:"I ___ walking home when it started to rain.", options:["was","were","am","is"], answer:0 },
+    { q:"He had ___ his homework before dinner.", options:["finish","finished","finishing","to finish"], answer:1 },
+    { q:"The crime rate ___ in recent years.", options:["has increased","increased","was increasing","is increase"], answer:0 },
+    { q:"They ___ arrested the wrong man.", options:["had","have","were","was"], answer:1 },
+    { q:"The police ___ investigate the case.", options:["are","is","were","am"], answer:0 },
+    { q:"I ___ just finished my work when he called.", options:["have","had","was","were"], answer:1 },
+    { q:"He ___ in prison for ten years.", options:["is","was","has been","have been"], answer:2 },
+    { q:"The evidence was ___ by the detective.", options:["examine","examining","examined","examines"], answer:2 }
+  ],
+  ch3: [
+    { q:"I think it ___ rain tomorrow.", options:["will","is going to","shall","would"], answer:0 },
+    { q:"We ___ travel next week; we already bought tickets.", options:["will","are going to","were","have"], answer:1 },
+    { q:"The hotel is ___ expensive.", options:["too","very much","enough","much"], answer:0 },
+    { q:"___ did you stay in Paris?", options:["How long","How many","What long","Where long"], answer:0 },
+    { q:"I ___ visit my uncle next weekend (plan).", options:["will","am going to","would","shall"], answer:1 },
+    { q:"The trip was ___ exciting.", options:["very","too much","enough","much"], answer:0 },
+    { q:"___ did you travel to?", options:["Where","What","Who","When"], answer:0 },
+    { q:"The room is not big ___ for four people.", options:["too","enough","much","very"], answer:1 },
+    { q:"She ___ studying right now.", options:["is","am","are","was"], answer:0 },
+    { q:"___ is your flight?", options:["When","Where","What","Who"], answer:0 },
+    { q:"The hotel was ___ comfortable.", options:["quite","too much","enough","much"], answer:0 },
+    { q:"I'll ___ visit you soon.", options:["will","be","have","being"], answer:1 },
+    { q:"We are going to ___ a tour.", options:["taking","take","took","takes"], answer:1 },
+    { q:"He was ___ tired after the trip.", options:["extremely","too much","enough","much"], answer:0 },
+    { q:"___ is the weather like?", options:["What","Where","Who","When"], answer:0 },
+    { q:"We will ___ arrive at 6 p.m.", options:["will","be","have","being"], answer:1 },
+    { q:"She is looking ___ her passport.", options:["for","after","up","to"], answer:0 },
+    { q:"The flight is ___ at 6 p.m.", options:["leave","leaving","left","leaves"], answer:1 },
+    { q:"___ far is the airport?", options:["How","What","Where","When"], answer:0 },
+    { q:"I think he ___ come later.", options:["will","is going to","would","shall"], answer:0 }
+  ],
+  ch4: [
+    { q:"She gave the book ___ me.", options:["to","for","at","with"], answer:0 },
+    { q:"The man ___ lives next door is a teacher.", options:["which","who","whose","where"], answer:1 },
+    { q:"This is the house ___ I grew up.", options:["which","who","where","whose"], answer:2 },
+    { q:"I bought a present ___ my sister.", options:["to","for","at","with"], answer:1 },
+    { q:"The film ___ we watched was great.", options:["which","who","whose","where"], answer:0 },
+    { q:"This is the girl ___ won the prize.", options:["which","who","whose","where"], answer:1 },
+    { q:"The car ___ I bought is red.", options:["which","who","whose","where"], answer:0 },
+    { q:"He gave the money ___ the charity.", options:["to","for","at","with"], answer:0 },
+    { q:"This is the boy ___ mother is a doctor.", options:["which","who","whose","where"], answer:2 },
+    { q:"The place ___ we stayed was lovely.", options:["which","who","where","whose"], answer:2 },
+    { q:"I bought a gift ___ my mother.", options:["to","for","at","with"], answer:1 },
+    { q:"The book ___ is on the table is mine.", options:["which","who","whose","where"], answer:0 },
+    { q:"She showed the photo ___ me.", options:["to","for","at","with"], answer:0 },
+    { q:"The teacher ___ taught us retired.", options:["which","who","whose","where"], answer:1 },
+    { q:"The day ___ we met was special.", options:["which","who","when","where"], answer:2 },
+    { q:"He sent a letter ___ his friend.", options:["to","for","at","with"], answer:0 },
+    { q:"This is the book ___ I was looking for.", options:["which","who","whose","where"], answer:0 },
+    { q:"The house ___ we live is old.", options:["which","who","where","whose"], answer:2 },
+    { q:"I told the story ___ my brother.", options:["to","for","at","with"], answer:0 },
+    { q:"The boy ___ dog is barking is my cousin.", options:["which","who","whose","where"], answer:2 }
+  ],
+  ch5: [
+    { q:"The doctor suggested that he ___ more rest.", options:["gets","get","getting","got"], answer:1 },
+    { q:"You're a teacher, ___ ?", options:["aren't you","don't you","isn't it","are you"], answer:0 },
+    { q:"I'd like you ___ the report.", options:["finish","to finish","finishing","finished"], answer:1 },
+    { q:"She doesn't like coffee, ___ ?", options:["does she","doesn't she","is she","isn't she"], answer:0 },
+    { q:"I suggest that she ___ a break.", options:["takes","take","taking","took"], answer:1 },
+    { q:"He recommended that we ___ earlier.", options:["leave","leaves","leaving","left"], answer:0 },
+    { q:"They want us ___ the meeting.", options:["attend","to attend","attending","attended"], answer:1 },
+    { q:"You work here, ___ ?", options:["don't you","do you","aren't you","are you"], answer:0 },
+    { q:"I'd like ___ to help me.", options:["you","your","yours","yourself"], answer:0 },
+    { q:"She insisted that he ___ the truth.", options:["tells","tell","telling","told"], answer:1 },
+    { q:"He wants you ___ him with the project.", options:["help","to help","helping","helped"], answer:1 },
+    { q:"It's a nice day, ___ ?", options:["isn't it","is it","doesn't it","does it"], answer:0 },
+    { q:"I demand that she ___ immediately.", options:["leaves","leave","leaving","left"], answer:1 },
+    { q:"They don't know her, ___ ?", options:["do they","don't they","are they","aren't they"], answer:0 },
+    { q:"I'd like her ___ the letter.", options:["write","to write","writing","wrote"], answer:1 },
+    { q:"The manager requested that we ___ on time.", options:["arrive","arrives","arriving","arrived"], answer:0 },
+    { q:"You haven't met him, ___ ?", options:["have you","haven't you","did you","didn't you"], answer:0 },
+    { q:"He suggested ___ a taxi.", options:["take","to take","taking","took"], answer:2 },
+    { q:"I'd like them ___ the event.", options:["organize","to organize","organizing","organized"], answer:1 },
+    { q:"She advised that he ___ a doctor.", options:["see","sees","seeing","saw"], answer:0 }
+  ],
+  ch6: [
+    { q:"I enjoy ___ in the park.", options:["walk","to walk","walking","walked"], answer:2 },
+    { q:"She decided ___ a new car.", options:["buying","to buy","buy","bought"], answer:1 },
+    { q:"If it rains, we ___ stay home.", options:["will","would","are","were"], answer:0 },
+    { q:"I'd rather ___ tea than coffee.", options:["drink","drinking","to drink","drank"], answer:0 },
+    { q:"He avoids ___ junk food.", options:["eat","to eat","eating","eats"], answer:2 },
+    { q:"They hope ___ the prize.", options:["win","to win","winning","won"], answer:1 },
+    { q:"If you heat water, it ___ boil.", options:["will","would","is","were"], answer:0 },
+    { q:"I prefer ___ at home.", options:["stay","to stay","staying","stayed"], answer:1 },
+    { q:"She promised ___ me.", options:["call","to call","calling","called"], answer:1 },
+    { q:"If we recycle, we ___ waste.", options:["will reduce","would reduce","reduce","reduced"], answer:0 },
+    { q:"He enjoys ___ music.", options:["listen","to listen","listening","listened"], answer:2 },
+    { q:"I'd rather ___ at home.", options:["stay","staying","to stay","stayed"], answer:0 },
+    { q:"They plan ___ a new park.", options:["build","to build","building","built"], answer:1 },
+    { q:"If she ___ hard, she will pass.", options:["studies","study","studied","studying"], answer:0 },
+    { q:"He suggested ___ a taxi.", options:["take","to take","taking","took"], answer:2 },
+    { q:"I want ___ a doctor.", options:["become","to become","becoming","became"], answer:1 },
+    { q:"If it ___ tomorrow, we will cancel.", options:["rains","rain","rained","raining"], answer:0 },
+    { q:"She avoids ___ late.", options:["be","to be","being","been"], answer:2 },
+    { q:"I'd rather ___ than stay.", options:["go","going","to go","went"], answer:0 },
+    { q:"They decided ___ the project.", options:["start","to start","starting","started"], answer:1 }
+  ],
+  ch7: [
+    { q:"She bought a ___ table.", options:["wooden round big","big round wooden","round big wooden","wooden big round"], answer:1 },
+    { q:"The room is ___ small for five people.", options:["enough","too","very much","much"], answer:1 },
+    { q:"He isn't old ___ to drive.", options:["too","enough","much","very"], answer:1 },
+    { q:"Which is correct order?", options:["new nice house","nice new house","house new nice","new house nice"], answer:1 },
+    { q:"I have a ___ car.", options:["red small new","new small red","small new red","new red small"], answer:1 },
+    { q:"The bag is ___ heavy to carry.", options:["too","enough","very","much"], answer:0 },
+    { q:"She has ___ money to buy the car.", options:["too","enough","very","much"], answer:1 },
+    { q:"This is a ___ dress.", options:["beautiful long white","long beautiful white","white long beautiful","beautiful white long"], answer:0 },
+    { q:"The tea is ___ hot.", options:["too","enough","much","very"], answer:0 },
+    { q:"It's a ___ house.", options:["big old stone","old big stone","stone big old","big stone old"], answer:0 },
+    { q:"The box is ___ heavy for me.", options:["too","enough","much","very"], answer:0 },
+    { q:"She doesn't have ___ time to finish.", options:["too","enough","much","very"], answer:1 },
+    { q:"It's a ___ painting.", options:["beautiful modern French","modern beautiful French","French beautiful modern","beautiful French modern"], answer:0 },
+    { q:"I'm ___ tired to walk.", options:["too","enough","much","very"], answer:0 },
+    { q:"They have ___ food for everyone.", options:["too","enough","much","very"], answer:1 },
+    { q:"He bought a ___ watch.", options:["nice gold Swiss","Swiss gold nice","gold nice Swiss","nice Swiss gold"], answer:0 },
+    { q:"The water is ___ cold.", options:["too","enough","much","very"], answer:0 },
+    { q:"It's a ___ building.", options:["tall modern glass","modern tall glass","glass tall modern","tall glass modern"], answer:0 },
+    { q:"The room isn't ___ for six people.", options:["too","enough big","big enough","very"], answer:2 },
+    { q:"This is a ___ book.", options:["thick old Arabic","old thick Arabic","Arabic old thick","thick Arabic old"], answer:0 }
+  ],
+  ch8: [
+    { q:"___ is my favorite sport.", options:["Swim","Swimming","To swim","Swam"], answer:1 },
+    { q:"She has been ___ for two hours.", options:["run","running","runs","ran"], answer:1 },
+    { q:"This is the best game I ___ .", options:["have ever seen","saw","see","was seeing"], answer:0 },
+    { q:"He plays football ___ .", options:["good","well","better","best"], answer:1 },
+    { q:"___ is healthy.", options:["Run","Running","To run","Ran"], answer:1 },
+    { q:"He has been ___ since morning.", options:["study","studying","studied","studies"], answer:1 },
+    { q:"This is the most exciting match I ___ .", options:["have ever watched","watched","watch","was watching"], answer:0 },
+    { q:"She sings ___ .", options:["beautiful","beautifully","beauty","beautify"], answer:1 },
+    { q:"___ tennis is fun.", options:["Play","Playing","To play","Played"], answer:1 },
+    { q:"They have been ___ for three hours.", options:["train","training","trained","trains"], answer:1 },
+    { q:"This is the fastest car I ___ .", options:["have ever driven","drove","drive","was driving"], answer:0 },
+    { q:"He drives ___ .", options:["careful","carefully","care","carefulness"], answer:1 },
+    { q:"___ basketball is my hobby.", options:["Play","Playing","To play","Played"], answer:1 },
+    { q:"How long ___ you been playing?", options:["do","have","did","are"], answer:1 },
+    { q:"This is the tallest building I ___ .", options:["have ever seen","saw","see","was seeing"], answer:0 },
+    { q:"She speaks English ___ .", options:["fluent","fluently","fluency","fluentness"], answer:1 },
+    { q:"___ chess is challenging.", options:["Play","Playing","To play","Played"], answer:1 },
+    { q:"She has been ___ for the team for two years.", options:["play","playing","played","plays"], answer:1 },
+    { q:"This is the best book I ___ .", options:["have ever read","read","read (past)","was reading"], answer:0 },
+    { q:"He runs ___ .", options:["fast","fastly","fastness","fasting"], answer:0 }
+  ],
+  ch9: [
+    { q:"I'm ___ with this book.", options:["bore","boring","bored","bores"], answer:2 },
+    { q:"The movie was so ___ that we laughed.", options:["fun","funny","funnily","funnier"], answer:1 },
+    { q:"The more you practice, the ___ you get.", options:["good","better","best","well"], answer:1 },
+    { q:"He ___ be tired after the long trip.", options:["must","can","will","shall"], answer:0 },
+    { q:"The book is ___ .", options:["bored","boring","bore","bores"], answer:1 },
+    { q:"She was ___ by the news.", options:["excite","exciting","excited","excites"], answer:2 },
+    { q:"The more you read, the ___ you learn.", options:["much","more","most","many"], answer:1 },
+    { q:"She ___ be at home now.", options:["might","must not","can","will not"], answer:0 },
+    { q:"I'm ___ in learning new things.", options:["interest","interesting","interested","interests"], answer:2 },
+    { q:"The story was ___ .", options:["amused","amusing","amuse","amuses"], answer:1 },
+    { q:"The less you eat, the ___ you become.", options:["hungry","hungrier","hungriest","hungrily"], answer:1 },
+    { q:"She ___ be happy about it.", options:["can","could","will not","must"], answer:1 },
+    { q:"The film was ___ .", options:["bored","boring","bore","bores"], answer:1 },
+    { q:"He was ___ by the loud noise.", options:["frighten","frightening","frightened","frightens"], answer:2 },
+    { q:"The more you work, the ___ you earn.", options:["much","more","most","many"], answer:1 },
+    { q:"He ___ be at school now.", options:["may","must","can","will"], answer:0 },
+    { q:"I'm ___ of spiders.", options:["scare","scary","scared","scares"], answer:2 },
+    { q:"The joke was so ___ .", options:["fun","funny","funnily","funnier"], answer:1 },
+    { q:"The more you travel, the ___ you become.", options:["wise","wiser","wisest","wisely"], answer:1 },
+    { q:"She ___ be home by now.", options:["must","could","will not","can"], answer:0 }
+  ],
+  ch10: [
+    { q:"I need to ___ the light before sleeping.", options:["turn off","turn on","turn up","turn down"], answer:0 },
+    { q:"How ___ sugar do you need?", options:["many","much","few","a few"], answer:1 },
+    { q:"Would you ___ some tea?", options:["like","want","love","prefer"], answer:0 },
+    { q:"There are ___ apples on the table.", options:["much","a little","a few","little"], answer:2 },
+    { q:"Please ___ the TV when you leave.", options:["turn off","turn on","turn up","turn down"], answer:0 },
+    { q:"How ___ eggs do you need?", options:["many","much","little","a little"], answer:0 },
+    { q:"I'd like ___ water, please.", options:["a","an","some","any"], answer:2 },
+    { q:"There isn't ___ milk in the fridge.", options:["some","any","many","a few"], answer:1 },
+    { q:"She looked ___ her little brother.", options:["after","at","for","into"], answer:0 },
+    { q:"How ___ rice do we need?", options:["many","much","few","a few"], answer:1 },
+    { q:"I'd like ___ cup of tea.", options:["a","an","some","any"], answer:0 },
+    { q:"There are ___ cookies left.", options:["little","a little","few","a few"], answer:3 },
+    { q:"He turned ___ the radio loudly.", options:["up","off","down","on"], answer:0 },
+    { q:"How ___ time do you have?", options:["many","much","few","a few"], answer:1 },
+    { q:"Would you like ___ orange?", options:["a","an","some","any"], answer:1 },
+    { q:"There is ___ bread on the table.", options:["many","a few","some","any"], answer:2 },
+    { q:"She put ___ the fire.", options:["out","on","up","in"], answer:0 },
+    { q:"How ___ books do you have?", options:["many","much","little","a little"], answer:0 },
+    { q:"I'd like ___ bread.", options:["a","an","some","any"], answer:2 },
+    { q:"There are ___ people in the room.", options:["much","a little","many","little"], answer:2 }
+  ],
+  ch11: [
+    { q:"Endangered species ___ protected.", options:["must be","must","must to be","must is"], answer:0 },
+    { q:"It ___ that elephants have excellent memory.", options:["is said","says","said","is saying"], answer:0 },
+    { q:"___ cats and dogs are popular pets.", options:["Both","Either","Neither","All"], answer:0 },
+    { q:"___ of the animals were harmed.", options:["None","All","Both","Each"], answer:0 },
+    { q:"The animals ___ fed every day.", options:["must be","must","must to be","must is"], answer:0 },
+    { q:"It ___ that dolphins are intelligent.", options:["is believed","believes","believed","is believing"], answer:0 },
+    { q:"___ the cat and the dog are sleeping.", options:["Both","Either","Neither","All"], answer:0 },
+    { q:"___ of the two options is good.", options:["Neither","Both","All","Each"], answer:0 },
+    { q:"These animals ___ protected by law.", options:["should be","should","should to be","should is"], answer:0 },
+    { q:"It ___ that the species is endangered.", options:["is reported","reports","reported","is reporting"], answer:0 },
+    { q:"___ dogs and cats are mammals.", options:["Both","Either","Neither","All"], answer:0 },
+    { q:"___ of my friends like animals.", options:["None","All","Both","Each"], answer:0 },
+    { q:"Wild animals ___ in their natural habitat.", options:["should live","should be lived","should living","should to live"], answer:0 },
+    { q:"It ___ that bees are important for agriculture.", options:["is known","knows","knew","is knowing"], answer:0 },
+    { q:"___ the lion and the tiger are big cats.", options:["Both","Either","Neither","All"], answer:0 },
+    { q:"___ of the birds has flown away.", options:["Each","Both","All","Every"], answer:0 },
+    { q:"Endangered animals ___ protected.", options:["can be","can","can to be","can is"], answer:0 },
+    { q:"It ___ that the elephant is the largest land animal.", options:["is said","says","said","is saying"], answer:0 },
+    { q:"___ animals and plants need protection.", options:["Both","Either","Neither","All"], answer:0 },
+    { q:"___ of the species has been saved.", options:["None","Both","All","Each"], answer:0 }
+  ],
+  ch12: [
+    { q:"If I ___ you, I would apologize.", options:["am","was","were","be"], answer:2 },
+    { q:"If she had studied, she ___ passed.", options:["would","would have","will have","had"], answer:1 },
+    { q:"By next year, I ___ graduated.", options:["will","will have","have","would have"], answer:1 },
+    { q:"He behaves as if he ___ the boss.", options:["is","were","was","be"], answer:1 },
+    { q:"If I ___ rich, I would travel the world.", options:["am","was","were","be"], answer:2 },
+    { q:"If he had known, he ___ helped.", options:["would","would have","will have","had"], answer:1 },
+    { q:"This time tomorrow, I ___ flying to London.", options:["will","will be","am","was"], answer:1 },
+    { q:"She talks as if she ___ everything.", options:["knows","knew","know","knowing"], answer:1 },
+    { q:"If I ___ you, I would study harder.", options:["am","was","were","be"], answer:2 },
+    { q:"If they had arrived earlier, they ___ the show.", options:["would catch","would have caught","will catch","caught"], answer:1 },
+    { q:"By 2030, Saudi Arabia ___ achieved Vision 2030 goals.", options:["will","will have","has","would have"], answer:1 },
+    { q:"He acts as if he ___ the owner.", options:["is","were","was","be"], answer:1 },
+    { q:"If I ___ more time, I would visit you.", options:["have","had","has","having"], answer:1 },
+    { q:"If she had called, I ___ answered.", options:["would","would have","will have","had"], answer:1 },
+    { q:"This time next week, we ___ traveling.", options:["will","will be","are","were"], answer:1 },
+    { q:"She behaves as if she ___ a queen.", options:["is","were","was","be"], answer:1 },
+    { q:"If I ___ you, I would take the offer.", options:["am","was","were","be"], answer:2 },
+    { q:"If he had worked hard, he ___ succeeded.", options:["would","would have","will have","had"], answer:1 },
+    { q:"By the year 2050, technology ___ changed everything.", options:["will","will have","has","would have"], answer:1 },
+    { q:"He talks as though he ___ there.", options:["is","were","was","be"], answer:1 }
+  ]
+};
+
+/* ===================== أدوات عشوائية وبناء الاختبار ===================== */
+function shuffle(arr){
+  const a=[...arr];
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+function shuffleQuestion(q){
+  const indexed=q.options.map((opt,idx)=>({opt,correct:idx===q.answer}));
+  const mixed=shuffle(indexed);
+  return { q:q.q, options:mixed.map(x=>x.opt), answer:mixed.findIndex(x=>x.correct) };
+}
+function buildQuiz(level){
+  let pool=[];
+  if(level===1) pool=shuffle(chapterBank.ch1);
+  else{
+    const parts=[];
+    const perUnit=Math.floor(20/level);
+    const remainder=20-perUnit*level;
+    for(let i=1;i<=level;i++){
+      const take=perUnit+(i===level?remainder:0);
+      parts.push(...shuffle(chapterBank[`ch${i}`]).slice(0,take));
+    }
+    pool=shuffle(parts);
+  }
+  return shuffle(pool.map(shuffleQuestion));
+}
+function buildFinalQuiz(){
+  const keys=["ch1","ch2","ch3","ch4","ch5","ch6","ch7","ch8","ch9","ch10","ch11","ch12"];
+  const all=[];
+  keys.forEach(k=>{ all.push(...shuffle(chapterBank[k]).slice(0,4)); });
+  return shuffle(all.slice(0,40).map(shuffleQuestion));
+}
+
+/* ===================== التطبيق ===================== */
+let currentQuiz=null;
+const app=document.getElementById("app");
+
+function goToPage(page){
+  window.scrollTo({top:0,behavior:"smooth"});
+  if(page==="welcome") renderWelcome();
+  else if(page==="home") renderHomeHub();
+  else if(page==="lessonsList") renderLessonsList();
+  else if(page==="examsList") renderExamsList();
+  else if(page.startsWith("lesson")) renderLesson(page);
+  else if(page.startsWith("quiz")) renderQuiz(parseInt(page.replace("quiz","")));
+  else if(page==="finalQuiz") renderFinalQuiz();
+}
+
+function renderWelcome(){
+  app.innerHTML=`
+    <section class="welcome-page">
+      <div class="author">Prepared by: Saud Al-Sayeeri</div>
+      <h2>👋 Welcome!</h2>
+      <p class="lead">MegaGoal 2 Review — Grade 11 Pathways — Second Year</p>
+      <button class="btn-enter" onclick="goToPage('home')">Enter Home Page ➔</button>
+    </section>
+  `;
+}
+
+function renderHomeHub(){
+  app.innerHTML=`
+    <section class="hub-page">
+      <h2>Home Page</h2>
+      <p class="sub">Choose the section you want to enter</p>
+      <div class="hub-grid">
+        <div class="hub-tile" onclick="goToPage('lessonsList')">
+          <div class="icon">📗</div>
+          <h3>Lessons</h3>
+          <p>Choose a unit to study (12 units)</p>
+        </div>
+        <div class="hub-tile exams" onclick="goToPage('examsList')">
+          <div class="icon">📝</div>
+          <h3>Quizzes</h3>
+          <p>Cumulative unit quizzes + Final Quiz</p>
+        </div>
+      </div>
+      <div class="actions" style="margin-top:26px">
+        <button class="back-btn" onclick="goToPage('welcome')">⬅ Back to Welcome</button>
+      </div>
+    </section>
+  `;
+}
+
+function renderLessonsList(){
+  const items = [
+    ["u1","Unit 1: Connected by Technology"],
+    ["u2","Unit 2: Crime Doesn't Pay"],
+    ["u3","Unit 3: Far and Away"],
+    ["u4","Unit 4: TV Around the World"],
+    ["u5","Unit 5: Working 9 to 5"],
+    ["u6","Unit 6: Going Green"],
+    ["u7","Unit 7: There's No Place Like Home"],
+    ["u8","Unit 8: The Sporting Life"],
+    ["u9","Unit 9: Laugh Out Loud"],
+    ["u10","Unit 10: You Are What You Eat"],
+    ["u11","Unit 11: Amazing Animals"],
+    ["u12","Unit 12: What Would You Do?"]
+  ];
+  app.innerHTML=`
+    <section class="list-page">
+      <div class="top-back">
+        <h2>📗 Lessons (12 Units)</h2>
+        <button class="back-btn" onclick="goToPage('home')">⬅ Back</button>
+      </div>
+      <p class="hint">Choose a unit (Key Points + Summary + Arabic Explanation + 4 Practice Questions):</p>
+      <div class="page-list">
+        ${items.map(([key,title])=>`
+          <button class="page-btn" onclick="goToPage('${key}')">
+            ${title}
+            <span class="desc">Summary + Arabic + 4 Questions</span>
+          </button>
+        `).join("")}
+      </div>
+    </section>
+  `;
+}
+
+function renderExamsList(){
+  const units = [
+    "Connected by Technology","Crime Doesn't Pay","Far and Away","TV Around the World",
+    "Working 9 to 5","Going Green","There's No Place Like Home","The Sporting Life",
+    "Laugh Out Loud","You Are What You Eat","Amazing Animals","What Would You Do?"
+  ];
+  app.innerHTML=`
+    <section class="list-page">
+      <div class="top-back">
+        <h2>📝 Quizzes</h2>
+        <button class="back-btn" onclick="goToPage('home')">⬅ Back</button>
+      </div>
+      <p class="hint">Choose a quiz (randomized each time):</p>
+      <div class="page-list">
+        ${units.map((u,i)=>`
+          <button class="page-btn exam-btn" onclick="goToPage('quiz${i+1}')">
+            Unit ${i+1} Quiz: ${u}
+            <span class="desc">20 questions (cumulative)</span>
+          </button>
+        `).join("")}
+        <button class="page-btn final-btn" onclick="goToPage('finalQuiz')">
+          🏆 Final Comprehensive Quiz
+          <span class="desc">40 questions from all units</span>
+        </button>
+      </div>
+    </section>
+  `;
+}
+
+function renderLesson(key){
+  const l=lessons[key];
+  if(!l){ app.innerHTML="<p>Lesson not found.</p>"; return; }
+  const practiceHTML=`
+    <div class="practice-box">
+      <h3>🧪 Practice Yourself (4 Questions)</h3>
+      ${l.practice.map((p,idx)=>`
+        <div class="practice-q" id="pq-${key}-${idx}">
+          <div class="pq-title">Question ${idx+1}: ${p.q}</div>
+          <div class="pq-options">
+            ${p.options.map((opt,j)=>`<button class="pq-opt" onclick="checkPractice('${key}',${idx},${j})">${opt}</button>`).join("")}
+          </div>
+          <div class="pq-feedback" id="fb-${key}-${idx}"></div>
+          <button class="solution-btn" onclick="toggleSolution('${key}-${idx}')">💡 Show Solution</button>
+          <div class="solution-content" id="sol-${key}-${idx}">${p.solution}</div>
+        </div>
+      `).join("")}
+    </div>
+  `;
+  const unitNum = parseInt(key.replace("u",""));
+  app.innerHTML=`
+    <div class="top-back">
+      <button class="back-btn" onclick="goToPage('lessonsList')">⬅ Back to Lessons</button>
+      <button class="back-btn" onclick="goToPage('home')">🏠 Home</button>
+    </div>
+    <div class="lesson-head">
+      <h2>${l.title}</h2>
+      <span class="tag">${l.tag}</span>
+    </div>
+    <div class="split">
+      <div class="side-box important">
+        <span class="box-title">⭐ Key Points</span>
+        ${l.important}
+      </div>
+      <div class="side-box summary">
+        <span class="box-title">📋 Summary</span>
+        ${l.summary}
+      </div>
+    </div>
+    <div class="arabic-explain">${l.arabic}</div>
+    ${practiceHTML}
+    <div class="actions">
+      <button class="btn btn-main" onclick="goToPage('quiz${unitNum}')">✏️ Start Unit Quiz</button>
+    </div>
+  `;
+}
+
+function checkPractice(lessonKey,qIdx,optIdx){
+  const q=lessons[lessonKey].practice[qIdx];
+  const box=document.getElementById(`pq-${lessonKey}-${qIdx}`);
+  const fb=document.getElementById(`fb-${lessonKey}-${qIdx}`);
+  const btns=box.querySelectorAll(".pq-opt");
+  btns.forEach(b=>b.disabled=true);
+  btns[q.answer].classList.add("correct");
+  if(optIdx===q.answer){
+    fb.textContent="✅ Correct! Well done.";
+    fb.className="pq-feedback ok";
+  } else {
+    btns[optIdx].classList.add("wrong");
+    fb.textContent="❌ Incorrect. Check the solution below.";
+    fb.className="pq-feedback no";
+  }
+  document.getElementById(`sol-${lessonKey}-${qIdx}`).classList.add("show");
+}
+function toggleSolution(id){
+  document.getElementById(`sol-${id}`).classList.toggle("show");
+}
+
+function renderQuiz(level){
+  const questions=buildQuiz(level);
+  currentQuiz={key:`quiz${level}`,questions,answers:new Array(questions.length).fill(null),submitted:false};
+  renderQuizUI();
+}
+function renderFinalQuiz(){
+  const questions=buildFinalQuiz();
+  currentQuiz={key:"finalQuiz",questions,answers:new Array(questions.length).fill(null),submitted:false};
+  renderQuizUI();
+}
+function renderQuizUI(){
+  const {key,questions,answers,submitted}=currentQuiz;
+  const titles={
+    quiz1:"Unit 1 Quiz",quiz2:"Unit 2 Quiz",quiz3:"Unit 3 Quiz",quiz4:"Unit 4 Quiz",
+    quiz5:"Unit 5 Quiz",quiz6:"Unit 6 Quiz",quiz7:"Unit 7 Quiz",quiz8:"Unit 8 Quiz",
+    quiz9:"Unit 9 Quiz",quiz10:"Unit 10 Quiz",quiz11:"Unit 11 Quiz",quiz12:"Unit 12 Quiz",
+    finalQuiz:"Final Comprehensive Quiz (40 questions)"
+  };
+  let html=`
+    <div class="top-back">
+      <button class="back-btn" onclick="goToPage('examsList')">⬅ Back to Quizzes</button>
+      <button class="back-btn" onclick="goToPage('home')">🏠 Home</button>
+    </div>
+    <div class="quiz-head"><h2>${titles[key]}</h2><span class="count">${questions.length} questions</span></div>
+  `;
+  questions.forEach((q,i)=>{
+    html+=`
+      <div class="question">
+        <div class="q-text"><span class="q-num">${i+1}</span><span>${q.q}</span></div>
+        <div class="options">
+          ${q.options.map((opt,j)=>{
+            let cls="option";
+            if(submitted){
+              cls+=" disabled";
+              if(j===q.answer)cls+=" correct";
+              else if(answers[i]===j)cls+=" wrong";
+            }
+            return `<button class="${cls}" onclick="selectAnswer(${i},${j})">${opt}</button>`;
+          }).join("")}
+        </div>
+      </div>`;
+  });
+  html+=`<div class="actions">${
+    !submitted
+      ? `<button class="btn btn-gold" onclick="submitQuiz()">✅ Submit Quiz</button>`
+      : `<button class="btn btn-main" onclick="goToPage('${key}')">🔁 Retake Quiz (New Questions)</button>
+         <button class="btn btn-outline" onclick="goToPage('examsList')">📝 Quizzes</button>`
+  }</div>`;
+  app.innerHTML=html;
+  if(submitted) showResult();
+}
+function selectAnswer(q,o){
+  if(currentQuiz.submitted) return;
+  currentQuiz.answers[q]=o;
+  renderQuizUI();
+}
+function submitQuiz(){
+  const un=currentQuiz.answers.filter(a=>a===null).length;
+  if(un>0 && !confirm(`You have ${un} unanswered question(s). Submit anyway?`)) return;
+  currentQuiz.submitted=true;
+  renderQuizUI();
+}
+function showResult(){
+  const {questions,answers}=currentQuiz;
+  let correct=0;
+  questions.forEach((q,i)=>{ if(answers[i]===q.answer) correct++; });
+  const total=questions.length;
+  const percent=Math.round((correct/total)*100);
+  const pass=percent>=60;
+  const box=`
+    <div class="result-box">
+      <h2>${pass?"🎉 Congratulations! You passed":"😔 Sorry, you did not pass"}</h2>
+      <div class="score ${pass?"pass":"fail"}">${percent}%</div>
+      <p>You answered ${correct} out of ${total} questions correctly</p>
+      <div class="actions">
+        <button class="btn btn-main" onclick="goToPage('${currentQuiz.key}')">🔁 Retake Quiz</button>
+        <button class="btn btn-outline" onclick="goToPage('examsList')">📝 Quizzes</button>
+      </div>
+    </div>`;
+  app.insertAdjacentHTML("afterbegin",box);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+renderWelcome();
+</script>
+</body>
+</html>
